@@ -4,4 +4,6 @@ Las notas de piano, guitarra, violín y flauta salen del banco de sonidos FluidR
 
 Licencia: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/). Se pueden usar y distribuir citando la fuente, como se hace en la app.
 
+Los sonidos de papel y cartón (`papel`) están hechos para AURIS con `scripts/sonidos_papel.py`; no tienen licencia de terceros.
+
 Carpetas: una por timbre (`piano`, `guitarra`, `violin`, `flauta`) y un archivo por nota, de `C3.mp3` a `B5.mp3`.
