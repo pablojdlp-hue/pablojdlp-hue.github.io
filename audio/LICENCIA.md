@@ -10,7 +10,7 @@ Carpetas: una por timbre (`piano`, `guitarra`, `violin`, `flauta`) y un archivo 
 
 ## Músicos (`musicos`)
 
-- **Instrumentos** (`salterio`, `campanas`, `lira`, que es un arpa popular, `monocordio`, que es un strumstick, y salterio, arpa, strumstick, flauta y tambor en `canto`): grabaciones reales de la Versilian Community Sample Library, https://github.com/sgossner/VCSL, licencia CC0.
+- **Instrumentos** (`salterio`, `campanas`, `lira`, que es un arpa popular, `monocordio`, que es un strumstick, `virginal`, que es un clavecín italiano, y salterio, arpa, strumstick, flauta y tambor en `canto`): grabaciones reales de la Versilian Community Sample Library, https://github.com/sgossner/VCSL, licencia CC0.
 - **`canto/hildegard`:** principio de «O frondens virga», cantado en directo por Makemi en 2006, https://commons.wikimedia.org/wiki/File:O_frondens_2.ogg, dominio público.
 - **`canto/alfonso`:** cantiga 100, «Santa Maria, strela do dia», cantada por Makemi, https://commons.wikimedia.org/wiki/File:Santa_Maria.ogg, dominio público. El acompañamiento está hecho para AURIS, a partir de la partitura de Antonio M. Romero Dorado (https://commons.wikimedia.org/wiki/File:CSM_100.png, CC BY-SA 2.5).
 - **`canto/guido`, `canto/codax`, `canto/machaut`, `voz_grave` y `voz_aguda`:** voces hechas por ordenador para AURIS con el modelo Kokoro (Apache 2.0) y WORLD. Las melodías son medievales, de dominio público: «Ut queant laxis», «Ondas do mar de Vigo», leída del pergamino Vindel, y «Douce dame jolie».
