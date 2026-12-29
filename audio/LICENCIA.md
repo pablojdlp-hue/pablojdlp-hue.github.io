@@ -16,6 +16,11 @@ Carpetas: una por timbre (`piano`, `guitarra`, `violin`, `flauta`) y un archivo 
 - **`canto/guido`, `canto/codax`, `canto/machaut`, `voz_grave` y `voz_aguda`:** voces hechas por ordenador para AURIS con el modelo Kokoro (Apache 2.0) y WORLD. Las melodías son medievales, de dominio público: «Ut queant laxis», «Ondas do mar de Vigo», leída del pergamino Vindel, y «Douce dame jolie».
 - **`canto/seikilos`:** «Epitafio de Seikilos», siglo I o II, de dominio público. Voz hecha con el mismo modelo; el acompañamiento es de AURIS.
 - **`canto/safo`, `canto/pitagoras`, `canto/enheduanna`:** melodías inventadas para AURIS; la de Safo sigue el ritmo de la estrofa sáfica. Las voces, con el mismo modelo.
+- **`organo`:** el mismo órgano renacentista que `bordon`.
+- **`canto/palestrina`:** principio del «Kyrie» de la *Missa Papae Marcelli*, de dominio público, leído de la edición en Humdrum incluida en music21. Seis voces hechas con el mismo modelo.
+- **`canto/victoria`:** principio de «O magnum mysterium», de dominio público, leído de la edición de Mutopia n.º 244. Al órgano.
+- **`canto/mila`:** Pavana II de *El maestro* (1536), de dominio público, leída de la edición de Mutopia. Con la guitarra FluidR3.
+- **`canto/cabezon` y `canto/casulana`:** melodías inventadas para AURIS. El órgano, el mismo; la voz, con el mismo modelo, y la guitarra FluidR3.
 - **`habla`:** lengua inventada, hecha con el mismo modelo. Las sílabas salen al azar y se descartan las que forman palabras en español, valenciano, inglés, francés, italiano, portugués o alemán.
 
 Se rehacen con `scripts/musica_medieval.py` y `scripts/voces_musicos.py`.
